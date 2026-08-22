@@ -37,11 +37,11 @@ Chain strategy: stacked-to-main
 
 ## Phase 2: core-image
 
-- [ ] 2.1 `packages/core/core-image`: jSquash dep, `Converter` for PNG/JPEG/WebP/AVIF
-- [ ] 2.2 Resize option (width/height/scale, aspect ratio preserved by default)
-- [ ] 2.3 Register in `formatRegistry` as a dynamic `import()` loader
-- [ ] 2.4 Test: PNG→WebP dimensions match; corrupted input rejected, no partial output
-- [ ] 2.5 Test: resize preserves aspect ratio; solo bundle excludes `core-media`
+- [x] 2.1 `packages/core/core-image`: jSquash dep, `Converter` for PNG/JPEG/WebP/AVIF
+- [x] 2.2 Resize option (width/height/scale, aspect ratio preserved by default)
+- [x] 2.3 Register in `formatRegistry` as a dynamic `import()` loader
+- [x] 2.4 Test: PNG→WebP dimensions match; corrupted input rejected, no partial output
+- [x] 2.5 Test: resize preserves aspect ratio; solo bundle excludes `core-media`
 
 ## Phase 3: core-document
 
