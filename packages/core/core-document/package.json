@@ -1,0 +1,22 @@
+{
+  "name": "@easyfile/core-document",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "types": "./src/index.ts",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@easyfile/shared": "0.0.1",
+    "@hyzyla/pdfium": "^2.1.13",
+    "@jsquash/png": "3.1.1",
+    "mammoth": "^1.12.1",
+    "pdf-lib": "^1.17.1",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+  }
+}
