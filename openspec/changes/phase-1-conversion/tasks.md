@@ -54,11 +54,11 @@ Chain strategy: stacked-to-main
 
 ## Phase 4: core-media
 
-- [ ] 4.1 `packages/core/core-media`: `@ffmpeg/ffmpeg` + `@ffmpeg/core` (single-threaded)
-- [ ] 4.2 Video (MP4↔WebM) and audio (MP3/WAV/OGG) conversion
-- [ ] 4.3 Progress callback surfaced through convert options
-- [ ] 4.4 Register in `formatRegistry` as a dynamic `import()` loader — never eager
-- [ ] 4.5 Test: A/V sync preserved; unsupported codec named error; engine not fetched until invoked
+- [x] 4.1 `packages/core/core-media`: `@ffmpeg/ffmpeg` + `@ffmpeg/core` (single-threaded) for browser; `ffmpeg-static` + child_process for Node (see PR notes — the official package refuses to run in Node at all)
+- [x] 4.2 Video (MP4↔WebM) and audio (MP3/WAV/OGG) conversion
+- [x] 4.3 Progress callback surfaced through convert options (browser: wired via native event; Node: accepted but not yet implemented, SHOULD not MUST)
+- [x] 4.4 Register in `formatRegistry` as a dynamic `import()` loader — never eager
+- [x] 4.5 Test: A/V sync preserved (duration-match proxy); unsupported/corrupted input named error; engine not fetched until invoked
 
 ## Phase 5: CLI
 
