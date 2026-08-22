@@ -45,12 +45,12 @@ Chain strategy: stacked-to-main
 
 ## Phase 3: core-document
 
-- [ ] 3.1 `packages/core/core-document`: pdf-lib — PDF→image, image→PDF, merge/split
-- [ ] 3.2 mammoth dep — DOCX→HTML/text
-- [ ] 3.3 SheetJS dep — XLSX/CSV/ODS interconversion
-- [ ] 3.4 Explicit rejection for unsupported office formats (e.g. PPTX), named error
-- [ ] 3.5 Register in `formatRegistry`
-- [ ] 3.6 Test: multi-page PDF→PNG page order; merge rejects password-protected PDF; unsupported office format rejected cleanly
+- [x] 3.1 `packages/core/core-document`: pdf-lib — PDF→image, image→PDF, merge/split
+- [x] 3.2 mammoth dep — DOCX→HTML/text
+- [x] 3.3 SheetJS dep — XLSX/CSV/ODS interconversion
+- [x] 3.4 Explicit rejection for unsupported office formats (e.g. PPTX), named error
+- [x] 3.5 Register in `formatRegistry`
+- [x] 3.6 Test: multi-page PDF→PNG page order; merge rejects password-protected PDF; unsupported office format rejected cleanly
 
 ## Phase 4: core-media
 
