@@ -1,0 +1,32 @@
+schema: spec-driven
+
+context: |
+  Tech stack: TypeScript, npm workspaces monorepo, Next.js (App Router) for web, Vitest for tests
+  Architecture: local-first conversion engine (WASM codecs), shared unmodified across web/CLI/library/agent
+    surfaces — no server-side file processing, files never leave the user's device
+  Testing: Vitest
+  Style: MIT license, ESM
+
+rules:
+  proposal:
+    - Include rollback plan for risky changes
+  specs:
+    - Use Given/When/Then for scenarios
+    - Use RFC 2119 keywords (MUST, SHALL, SHOULD, MAY)
+  design:
+    - Include sequence diagrams for complex flows
+    - Document architecture decisions with rationale
+  tasks:
+    - Group by phase, use hierarchical numbering
+    - Keep tasks completable in one session
+  apply:
+    guidelines:
+      - Follow existing code patterns
+    tdd: false
+    test_command: "npm test"
+  verify:
+    test_command: "npm test"
+    build_command: "npm run build"
+    coverage_threshold: 0
+  archive:
+    - Warn before merging destructive deltas
