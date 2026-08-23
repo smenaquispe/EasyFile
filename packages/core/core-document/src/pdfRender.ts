@@ -1,7 +1,8 @@
 import { PDFiumLibrary } from "@hyzyla/pdfium";
 import encodePng from "@jsquash/png/encode.js";
 import { init as initPngEncode } from "@jsquash/png/encode.js";
-import { isNode, loadNodeWasmBytes } from "@easyfile/shared";
+import { isNode } from "@easyfile/shared";
+import { loadNodeWasmBytes } from "@easyfile/shared/wasmLoader";
 
 let pngEncoderReady: Promise<void> | undefined;
 

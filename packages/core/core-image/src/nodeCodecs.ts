@@ -1,4 +1,4 @@
-import { loadNodeWasmBytes, loadNodeWasmModule } from "@easyfile/shared";
+import { loadNodeWasmBytes, loadNodeWasmModule } from "@easyfile/shared/wasmLoader";
 import { simd } from "wasm-feature-detect";
 
 import { init as initPngDecode } from "@jsquash/png/decode.js";

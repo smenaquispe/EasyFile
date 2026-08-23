@@ -69,9 +69,12 @@ Chain strategy: stacked-to-main
 
 ## Phase 6: Web app
 
-- [ ] 6.1 Scaffold `apps/web` (Next.js App Router), drag-and-drop + file-picker
-- [ ] 6.2 Wire format selection to `formatRegistry`'s supported outputs for detected input
-- [ ] 6.3 Wire conversion trigger (lazy `import()`), progress display, result download
-- [ ] 6.4 Error UI for failed/unsupported conversions
-- [ ] 6.5 Vercel deploy config — static/edge only, no server conversion route
-- [ ] 6.6 Playwright E2E: drop→convert→download; assert zero network requests carry file bytes
+Note: done ahead of Phase 5 (CLI) per explicit user request — wanted to see
+the dev-mode result before wiring Vercel CI/CD. Phase 5 (CLI) still pending.
+
+- [x] 6.1 Scaffold `apps/web` (Next.js App Router), drag-and-drop + file-picker
+- [x] 6.2 Wire format selection to `formatRegistry`'s supported outputs for detected input
+- [x] 6.3 Wire conversion trigger (lazy `import()`), result download (progress display: browser engine only — core-media/ffmpeg isn't wired into this UI yet, see Deviations)
+- [x] 6.4 Error UI for failed/unsupported conversions
+- [ ] 6.5 Vercel deploy config — next up, separate from this PR per user's request
+- [x] 6.6 Playwright E2E: drop→convert→download; assert zero network requests carry file bytes (verified for real in Chromium, not just written)
