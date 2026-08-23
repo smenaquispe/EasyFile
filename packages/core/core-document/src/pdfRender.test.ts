@@ -3,7 +3,7 @@ import decodePng from "@jsquash/png/decode.js";
 import { init as initPngDecode } from "@jsquash/png/decode.js";
 import { renderPdfToPngPages } from "./pdfRender.js";
 import { makeColoredPagesPdf } from "./testFixtures.js";
-import { loadNodeWasmBytes } from "@easyfile/shared";
+import { loadNodeWasmBytes } from "@easyfile/shared/wasmLoader";
 
 async function decodeCenterPixel(png: Uint8Array): Promise<number[]> {
   await initPngDecode(
